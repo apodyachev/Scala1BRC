@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/scala1brc/scala1brc.iml" filepath="$PROJECT_DIR$/.idea/modules/scala1brc/scala1brc.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/scala1brc/scala1brc.main.iml" filepath="$PROJECT_DIR$/.idea/modules/scala1brc/scala1brc.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/scala1brc/scala1brc.scala1brc-build.iml" filepath="$PROJECT_DIR$/.idea/modules/scala1brc/scala1brc.scala1brc-build.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/scala1brc/scala1brc.test.iml" filepath="$PROJECT_DIR$/.idea/modules/scala1brc/scala1brc.test.iml" />
+    </modules>
+  </component>
+</project>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="scala1brc,scala1brc.main,scala1brc.test,scala1brc_2308,scala1brc_2308.main,scala1brc_2308.test" />
+  </component>
+</project>
