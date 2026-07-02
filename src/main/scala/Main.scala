@@ -36,6 +36,7 @@ end Data
 
 
 @main def hello(): Unit =
+  val t1 = System.nanoTime()
   val stations = new Data()
   val filename = "input.txt"
   val source = Source.fromFile(filename)
@@ -46,6 +47,6 @@ end Data
     stations.add(key, value)
   source.close()
   stations.printItems()
-
-
-def msg = "I was compiled by Scala 3. :)"
+  val t2 = System.nanoTime()
+  println(s"Elapsed time: ${(t2 - t1) / 1e6} ms")
+end hello
